@@ -84,15 +84,6 @@ Use one row per day, chronological dates, and numeric energy values in kWh. Back
 - Recursive forecasts can accumulate error over longer horizons.
 - Future work: compare with seasonal-naive, ARIMA/SARIMA, XGBoost or LSTM; add weather and tariff variables; use real smart-meter data; and add prediction intervals.
 
-## 9. Suggested report chapters
-1. Introduction and problem statement
-2. Literature review / related work
-3. Dataset description and data preprocessing
-4. Exploratory data analysis
-5. Feature engineering and model development
-6. Evaluation and results
-7. Dashboard implementation
-8. Conclusion, limitations and future scope
 
-## 10. GitHub upload
-See the step-by-step instructions provided with the project in the chat. Do not upload passwords, API keys or private customer data.
+
+
